@@ -1,16 +1,141 @@
-# React + Vite
+# CRM AI Agent
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-powered CRM Agent built using FastAPI, React, Hugging Face Models, SQLite, and RAG.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### AI Chat Assistant
+- Natural language conversations
+- Context-aware responses
+- Conversation memory
+- Human-friendly response formatting
 
-## React Compiler
+### CRM Management
+- Create Leads
+- View Leads
+- Update Leads
+- Delete Leads
+- Lead Status Management
+- Lead Filtering & Search
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Smart Agent Capabilities
+- Intent Detection
+- Automatic Tool Selection
+- Multi-Step Workflows
+- Natural Language Commands
 
-## Expanding the Oxlint configuration
+### Knowledge Base (RAG)
+- Company knowledge retrieval
+- Document-based question answering
+- CRM + Knowledge Base integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+
+### Backend
+- FastAPI
+- Python
+
+### AI
+- Hugging Face Models
+
+### Database
+- SQLite
+
+### Knowledge Base
+- RAG (Retrieval-Augmented Generation)
+
+---
+
+## Project Architecture
+
+```text
+User
+ ↓
+React Chat UI
+ ↓
+FastAPI Backend
+ ↓
+AI Agent
+ ├── CRM Tools
+ │    ├── Create Lead
+ │    ├── Get Lead
+ │    ├── Update Lead
+ │    └── Delete Lead
+ │
+ ├── Conversation Memory
+ │
+ ├── Knowledge Base (RAG)
+ │
+ └── SQLite Database
+```
+
+
+## Project Progress
+
+### Completed
+
+- [x] Chat UI
+- [x] FastAPI Backend
+- [x] Frontend ↔ Backend Integration
+- [x] Hugging Face Model Integration
+- [x] Conversation Memory
+- [x] SQLite Database
+- [x] CRM CRUD Operations
+- [x] Smart Agent Tool Calling
+- [x] Response Formatting
+- [x] RAG Knowledge Base
+
+### Upcoming
+
+- [ ] Session-Based User Memory
+- [ ] Authentication & Roles
+- [ ] Analytics Dashboard
+- [ ] Autonomous CRM Actions
+- [ ] Production Deployment
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/f223242/CRM-AI-Agent.git
+```
+
+### Backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+```
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+### Run Backend
+
+```bash
+uvicorn app:app --reload
+```
+
+---
+
+## Author
+
+**Zubair Yaqoob**
+
+Computer Science Student | AI & Machine Learning Enthusiast
+
+GitHub:
+https://github.com/f223242
