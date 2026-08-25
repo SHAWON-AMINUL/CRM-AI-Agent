@@ -1,0 +1,5 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+openai>=1.0.0          # Used with HuggingFace Router (OpenAI-compatible)
+requests>=2.31.0       # Used by services/ai_services.py
+python-dotenv>=1.0.0

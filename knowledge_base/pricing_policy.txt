@@ -1,0 +1,13 @@
+Pricing Policy & Tiers:
+
+1. Starter Plan ($499 / month):
+   Includes basic CRM integration, 1 custom AI agent, standard email support, and up to 5,000 monthly AI interactions.
+
+2. Professional Plan ($1,499 / month):
+   Includes full CRM & SQLite tools automation, 3 custom AI agents, priority 24/7 support, RAG Knowledge Base integration, and up to 50,000 monthly AI interactions.
+
+3. Enterprise Custom Plan (Contact Sales):
+   Custom pricing for dedicated infrastructure, unlimited AI agents, custom LLM fine-tuning, SLA guarantees, and dedicated account manager.
+
+Payment Terms:
+Billing occurs on the 1st of every month via credit card or bank transfer. Annual subscriptions receive a 20% discount.

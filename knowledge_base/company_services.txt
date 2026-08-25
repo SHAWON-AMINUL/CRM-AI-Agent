@@ -1,0 +1,13 @@
+Company Services Overview:
+
+1. Custom AI & LLM Solutions:
+   We design and deploy custom AI agents, LLM integrations, fine-tuned models, and natural language interfaces tailored to business workflows.
+
+2. CRM Automation & Pipeline Integration:
+   End-to-end integration of intelligent CRM systems, SQLite database syncing, lead scoring, automated email/phone follow-ups, and sales tracking.
+
+3. Cloud Consulting & Backend Development:
+   Scalable cloud architecture design, FastAPI REST API development, database optimization, microservices, and secure infrastructure setup on AWS, Azure, and Google Cloud.
+
+4. Full-Stack Web Application Development:
+   Modern web application development using React, Vite, Python, and responsive UI frameworks built for maximum performance and security.

@@ -1,0 +1,9 @@
+Industries Served:
+
+We provide tailored CRM AI solutions and technical services across key global industries:
+
+1. E-Commerce & Retail: Automated customer support, product recommendations, and sales lead scoring.
+2. Healthcare & Medical: HIPAA-compliant data processing, appointment scheduling, and patient query automation.
+3. Real Estate: Automated lead qualification, property inquiry routing, and client management.
+4. Financial Services & Banking: Secure CRM automation, fraud alert notifications, and client portfolio management.
+5. Education & E-Learning: Student enrollment tracking, automated FAQ answering, and course support.

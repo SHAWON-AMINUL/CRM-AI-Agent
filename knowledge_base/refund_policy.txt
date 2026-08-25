@@ -1,0 +1,12 @@
+Refund & Cancellation Policy:
+
+1. 30-Day Money-Back Guarantee:
+   New clients are eligible for a 100% full refund within the first 30 days of service if our solutions fail to meet agreed project requirements.
+
+2. Refund Eligibility:
+   - Request must be submitted in writing within 30 calendar days of initial purchase.
+   - Proof of technical discrepancy or service dissatisfaction must be provided.
+   - Setup fees for custom Enterprise installations are non-refundable once infrastructure is deployed.
+
+3. Cancellation Process:
+   Clients can cancel subscriptions anytime with 14 days notice before the next billing cycle by contacting billing support.
